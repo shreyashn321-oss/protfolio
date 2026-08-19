@@ -1,0 +1,468 @@
+.education-section {
+  position: relative;
+
+  padding: 120px 28px;
+
+  overflow: hidden;
+
+  background: #08080d;
+
+  color: #ffffff;
+}
+
+.education-glow {
+  position: absolute;
+
+  right: -250px;
+  top: 20%;
+
+  width: 500px;
+  height: 500px;
+
+  border-radius: 50%;
+
+  background: rgba(168, 85, 247, 0.055);
+
+  filter: blur(130px);
+
+  pointer-events: none;
+}
+
+.education-container {
+  position: relative;
+
+  width: min(1180px, 100%);
+
+  margin: 0 auto;
+}
+
+/* HEADING */
+
+.education-heading {
+  display: flex;
+
+  align-items: flex-end;
+  justify-content: space-between;
+
+  gap: 50px;
+
+  margin-bottom: 75px;
+}
+
+.education-label {
+  margin: 0 0 14px;
+
+  color: #a855f7;
+
+  font-family: Arial, sans-serif;
+
+  font-size: 11px;
+  font-weight: 700;
+
+  letter-spacing: 4px;
+}
+
+.education-heading h2 {
+  margin: 0;
+
+  color: #eeeeF3;
+
+  font-family: Arial, sans-serif;
+
+  font-size: clamp(40px, 5vw, 62px);
+
+  line-height: 1.05;
+
+  letter-spacing: -3px;
+}
+
+.education-heading h2 span {
+  color: #74747f;
+}
+
+.education-intro {
+  max-width: 330px;
+
+  margin: 0 0 4px;
+
+  color: #777783;
+
+  font-family: Arial, sans-serif;
+
+  font-size: 13px;
+
+  line-height: 1.75;
+}
+
+/* TIMELINE */
+
+.education-timeline {
+  position: relative;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 0;
+}
+
+.education-timeline::before {
+  content: "";
+
+  position: absolute;
+
+  left: 210px;
+  top: 30px;
+  bottom: 30px;
+
+  width: 1px;
+
+  background: linear-gradient(
+    to bottom,
+    rgba(168, 85, 247, 0.45),
+    rgba(255, 255, 255, 0.06),
+    rgba(168, 85, 247, 0.2)
+  );
+}
+
+.education-card {
+  position: relative;
+
+  display: grid;
+
+  grid-template-columns: 180px 60px 1fr;
+
+  min-height: 250px;
+
+  padding-bottom: 55px;
+
+  box-sizing: border-box;
+}
+
+.education-card:last-child {
+  padding-bottom: 0;
+}
+
+/* YEAR */
+
+.education-year {
+  padding-top: 5px;
+
+  color: #686873;
+
+  font-family: monospace;
+
+  font-size: 10px;
+
+  letter-spacing: 0.5px;
+}
+
+/* MARKER */
+
+.education-marker {
+  position: relative;
+
+  display: flex;
+
+  justify-content: center;
+
+  padding-top: 4px;
+}
+
+.education-marker span {
+  position: relative;
+
+  z-index: 2;
+
+  width: 9px;
+  height: 9px;
+
+  border-radius: 50%;
+
+  background: #a855f7;
+
+  box-shadow:
+    0 0 0 5px #08080d,
+    0 0 0 6px rgba(168, 85, 247, 0.18),
+    0 0 16px rgba(168, 85, 247, 0.55);
+}
+
+/* CONTENT */
+
+.education-content {
+  padding: 28px 30px;
+
+  border: 1px solid rgba(255, 255, 255, 0.07);
+
+  border-radius: 16px;
+
+  background: rgba(255, 255, 255, 0.018);
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    background 0.3s ease;
+}
+
+.education-content:hover {
+  transform: translateX(6px);
+
+  border-color: rgba(168, 85, 247, 0.22);
+
+  background: rgba(168, 85, 247, 0.025);
+}
+
+.education-top {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 22px;
+}
+
+.education-number {
+  color: #45454f;
+
+  font-family: monospace;
+
+  font-size: 10px;
+}
+
+.education-status {
+  padding: 5px 8px;
+
+  color: #a855f7;
+
+  font-family: Arial, sans-serif;
+
+  font-size: 8px;
+  font-weight: 700;
+
+  letter-spacing: 1px;
+
+  border: 1px solid rgba(168, 85, 247, 0.18);
+
+  border-radius: 6px;
+
+  background: rgba(168, 85, 247, 0.05);
+}
+
+.education-content h3 {
+  margin: 0;
+
+  color: #eeeeF3;
+
+  font-family: Arial, sans-serif;
+
+  font-size: 24px;
+
+  letter-spacing: -0.6px;
+}
+
+.education-content h4 {
+  margin: 8px 0 0;
+
+  color: #a855f7;
+
+  font-family: Arial, sans-serif;
+
+  font-size: 12px;
+
+  font-weight: 500;
+}
+
+.education-content p {
+  max-width: 650px;
+
+  margin: 17px 0 0;
+
+  color: #777783;
+
+  font-family: Arial, sans-serif;
+
+  font-size: 12px;
+
+  line-height: 1.75;
+}
+
+/* BOTTOM */
+
+.education-bottom {
+  display: grid;
+
+  grid-template-columns: 1fr 0.35fr;
+
+  gap: 60px;
+
+  margin-top: 80px;
+
+  padding-top: 30px;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.education-quote {
+  display: flex;
+
+  gap: 15px;
+}
+
+.education-quote > span {
+  color: #a855f7;
+
+  font-family: Georgia, serif;
+
+  font-size: 38px;
+
+  line-height: 0.8;
+}
+
+.education-quote p {
+  max-width: 550px;
+
+  margin: 0;
+
+  color: #696973;
+
+  font-family: Arial, sans-serif;
+
+  font-size: 12px;
+
+  line-height: 1.8;
+}
+
+.education-focus {
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+}
+
+.education-focus span {
+  margin-bottom: 8px;
+
+  color: #4e4e58;
+
+  font-family: Arial, sans-serif;
+
+  font-size: 8px;
+  font-weight: 700;
+
+  letter-spacing: 1.5px;
+}
+
+.education-focus strong {
+  color: #c084fc;
+
+  font-family: Arial, sans-serif;
+
+  font-size: 14px;
+
+  font-weight: 600;
+}
+
+/* TABLET */
+
+@media (max-width: 800px) {
+  .education-heading {
+    align-items: flex-start;
+
+    flex-direction: column;
+
+    gap: 20px;
+  }
+
+  .education-intro {
+    max-width: 550px;
+  }
+
+  .education-timeline::before {
+    left: 20px;
+  }
+
+  .education-card {
+    grid-template-columns: 40px 1fr;
+
+    gap: 15px;
+  }
+
+  .education-year {
+    grid-column: 2;
+
+    grid-row: 1;
+
+    padding: 0 0 10px;
+  }
+
+  .education-marker {
+    grid-column: 1;
+
+    grid-row: 2;
+  }
+
+  .education-content {
+    grid-column: 2;
+
+    grid-row: 2;
+  }
+
+  .education-bottom {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 550px) {
+  .education-section {
+    padding: 90px 18px;
+  }
+
+  .education-heading h2 {
+    font-size: 39px;
+
+    letter-spacing: -2px;
+  }
+
+  .education-card {
+    grid-template-columns: 30px 1fr;
+
+    gap: 10px;
+
+    min-height: auto;
+
+    padding-bottom: 40px;
+  }
+
+  .education-timeline::before {
+    left: 14px;
+  }
+
+  .education-content {
+    padding: 22px 18px;
+  }
+
+  .education-content h3 {
+    font-size: 20px;
+  }
+
+  .education-top {
+    margin-bottom: 18px;
+  }
+
+  .education-status {
+    font-size: 7px;
+  }
+
+  .education-content p {
+    font-size: 11px;
+  }
+
+  .education-bottom {
+    margin-top: 55px;
+
+    gap: 35px;
+  }
+}
